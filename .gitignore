@@ -1,0 +1,26 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# Node
+node_modules/
+
+# Logs
+logs/
+*.log
+
+# Minikube
+.minikube/
+
+# VSCode
+.vscode/
+
+# Secrets
+.htpasswd
+*.pem
+*.key
+
+# OS
+.DS_Store
+Thumbs.db

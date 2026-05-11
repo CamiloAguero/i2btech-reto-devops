@@ -1,0 +1,23 @@
+replicaCount: 1
+
+image:
+  repository: basicservice
+  pullPolicy: IfNotPresent
+  tag: latest
+
+service:
+  port: 3000
+
+ingress:
+  enabled: true
+  className: nginx
+  host: basicservice.local
+  tlsSecretName: basicservice-tls
+
+basicAuth:
+  secretName: basicservice-basic-auth
+
+logs:
+  mountPath: /app/logs
+  hostPath: /mnt/data/basicservice/logs
+  storage: 1Gi
